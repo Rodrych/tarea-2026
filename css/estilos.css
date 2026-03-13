@@ -1,0 +1,128 @@
+body{
+    background-color: aquamarine;
+}
+.cajas{
+    background-color: rgb(184, 99, 99);
+    display: grid;
+    grid-gap: 5px;
+    padding: 5px;
+    width: 500px;
+    height: 500px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+    text-align: center;
+}
+.caja1{
+    background-color: turquoise;
+    grid-column: 1/4;
+    grid-row: 1/2;
+}
+.caja2{
+    background-color: turquoise;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.caja3{
+    background-color: turquoise;
+}
+.caja4{
+    background-color: turquoise;
+}
+.caja5{
+    background-color: turquoise;
+    grid-column: 1/3;
+    grid-row: 3/4;
+}
+.caja6{
+    background-color: turquoise;
+}
+.caja7{
+    background-color: turquoise;
+    grid-column: 1/2;
+    grid-row: 4/5;
+    width: 179px;
+    height: 190px;
+}
+.caja8{
+    background-color: turquoise;
+    grid-column: 2/4;
+    grid-row: 4/5;
+}
+.caja9{
+    background-color: turquoise;
+    grid-column: 1/2;
+    grid-row: 5/7;
+}
+.caja10{
+    background-color: turquoise;
+    grid-column: 2/3;
+    grid-row: 5/7;
+}
+.caja11{
+    background-color: turquoise;
+    grid-column: 3/4;
+    grid-row: 5/6;
+}
+.caja12{
+    background-color: turquoise;
+    grid-column: 3/4;
+    grid-row: 6/7;
+}
+.cara{
+    background-color: rgb(41, 114, 34);
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    margin-left: 25px;
+    margin-top: 3px;
+    position: absolute;
+}
+.ojo1{
+    background-color: black;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    margin-left: 25px;
+    margin-top: 25px;
+    position: absolute;
+}
+.ojo2{
+    background-color: black;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+    margin-left: 55px;
+    margin-top: 25px;
+}
+.boca{
+    background-color: black;
+    border-radius: 50%;
+    height: 20px;
+    width: 40px;
+    margin-left: 30px;
+    margin-top: 15px;
+}
+.oreja1{
+    background-color: rgb(41, 114, 34);
+    position: relative;
+    width: 15px;
+    height: 30px;
+    top: 50px;
+    left: 30px;
+    border-radius: 10px;
+}
+.oreja2{
+    background-color: rgb(41, 114, 34);
+    position: relative;
+    width: 15px;
+    height: 30px;
+    top: 25px;
+    left: 110px;
+    border-radius: 10px;
+}
+.caracompleta{
+    position: absolute;
+    left: 350px;
+    top: 200px;
+
+}
